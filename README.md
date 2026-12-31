@@ -1,0 +1,18 @@
+# Off Script website
+
+A responsive static one-page website. Open `index.html` in a browser to view it. No build step is required.
+
+## Before publishing
+
+- Add a real email address, WhatsApp number or booking link to the contact section in `index.html`. The supplied material did not include contact details, so the site does not claim to accept enquiries yet.
+- Confirm the services offered and add real project examples, founder information, regional languages and location when available. Do not invent client results.
+- Add a privacy policy and terms if appropriate for the finished site, especially before introducing a form or analytics.
+- The site uses Google Fonts, with local fallback fonts if unavailable.
+
+## Publish with GitHub Pages
+
+1. Create a GitHub repository and upload `index.html`, `style.css`, `script.js`, and this README to its root.
+2. In the repository, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select your default branch and `/ (root)`, then save.
+3. GitHub will provide the site URL when the deployment completes. Relative paths work for both account and project Pages sites.
+
+All site content and colours can be edited directly in the HTML and CSS files.
